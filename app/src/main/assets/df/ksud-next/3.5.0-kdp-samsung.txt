@@ -1,0 +1,1 @@
+KernelSU-Next v3.5.0 (33811, uapi 7) + Samsung KDP/RKP/DEFEX — S25 (6.6.127)

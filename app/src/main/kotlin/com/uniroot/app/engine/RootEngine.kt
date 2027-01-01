@@ -316,20 +316,20 @@ class RootEngine(private val context: Context) {
         DefaultSpec(
             name = "S93XX (Samsung S25) Next", flavor = "kernelsu_next", dir = "s93XX-next", deviceType = "samsung", classic = false,
             soAsset = "profiles/s93XX/cve.so",
-            koAsset = "df/ksud-next/3.3.0-s938x-proven",
-            ksudAsset = "df/ksud-next/3.3.0-s938x-proven",
+            koAsset = "df/ksud-next/3.5.0-kdp-samsung",
+            ksudAsset = "df/ksud-next/3.5.0-kdp-samsung",
         ),
         DefaultSpec(
             name = "S25 6.6.127 ZZHL Next", flavor = "kernelsu_next", dir = "s25-zzhl-next", deviceType = "samsung", classic = false,
             soAsset = "profiles/s25-zzhl/cve.so",
-            koAsset = "df/ksud-next/3.3.0-s938x-proven",
-            ksudAsset = "df/ksud-next/3.3.0-s938x-proven",
+            koAsset = "df/ksud-next/3.5.0-kdp-samsung",
+            ksudAsset = "df/ksud-next/3.5.0-kdp-samsung",
         ),
         DefaultSpec(
             name = "S25 6.6.127 ZZI4 Next", flavor = "kernelsu_next", dir = "s25-zzi4-next", deviceType = "samsung", classic = true,
             soAsset = "profiles/s25-zzi4/cve.so",
-            koAsset = "df/ksud-next/3.3.0-s938x-proven",
-            ksudAsset = "df/ksud-next/3.3.0-s938x-proven",
+            koAsset = "df/ksud-next/3.5.0-kdp-samsung",
+            ksudAsset = "df/ksud-next/3.5.0-kdp-samsung",
         ),
         DefaultSpec(
             name = "S26 Ultra 6.12.69 ZZHK Next", flavor = "kernelsu_next", dir = "s26u-zzhk-next", deviceType = "oppo", classic = false,
